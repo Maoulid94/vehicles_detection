@@ -1,0 +1,24 @@
+[project]
+name = "vehicles_detection"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "Maoulid94", email = "soubaneh2015@outlook.fr"},
+]
+dependencies = ["opencv-python>=4.11.0.86", "ultralytics>=8.3.155", "cvzone>=1.6.1", "lap>=0.5.12", "yt-dlp>=2025.6.9", "v>=1", "OpenCV-python-headless>=4.11.0.86", "opencv-contrib-python>=4.11.0.86"]
+requires-python = "==3.13.*"
+readme = "README.md"
+license = {text = "MIT"}
+
+
+[tool.pdm]
+distribution = false
+
+[tool.myapp]
+API_URL = "http://192.168.1.3:9092/api/DataIA/"
+
+[tool.pdm.scripts]
+track = "python src/main.py"
+mouse = "mouseEvent/mouse.py"
+person = "personDetection/person_detection.py"
+video = "personDetection/video.py"

@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+cvzone
+lap
+OpenCV-python-headless
+opencv-contrib-python
+yt-dlp
